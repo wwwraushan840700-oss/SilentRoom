@@ -69,6 +69,23 @@ Screenshots of the application can be added here.
 ### 7. Achievements
 ![Achievements](screenshots/Achievements.png)
 
+## Download APK
+
+**Latest Version:** v1.0.0
+
+[Download SilentRoom APK](https://github.com/wwwraushan840700-oss/SilentRoom/releases/latest/download/app-debug.apk)
+
+[View All Releases](https://github.com/wwwraushan840700-oss/SilentRoom/releases)
+
+## Installation Guide
+
+1. Download the APK from the link above.
+2. Open the downloaded APK on your Android device.
+3. Follow the Android installation prompts.
+4. Open SilentRoom and configure the required permissions in Settings.
+
+**Note:** This is a debug build intended for testing purposes.
+
 ## Developer
 **Name:** Raushan Kumar  
 **Course:** B.Tech – Computer Science and Engineering  
