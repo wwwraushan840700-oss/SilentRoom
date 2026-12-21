@@ -44,6 +44,32 @@ Screenshots of the application can be added here.
 - More customization options.
 - Improved focus reports and statistics.
 
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/36931.png)
+
+### 2. Settings
+![Settings](screenshots/36932.png)
+
+### 3. Focus Timer and Daily Progress
+![Focus Timer](screenshots/36933.png)
+
+### 4. Achievements
+![Achievements](screenshots/36934.png)
+
+### 5. Brain Gate
+![Brain Gate](screenshots/36935.png)
+
+### 6. Cooldown Mode
+![Cooldown](screenshots/36936.png)
+
+### 7. Accountability Partner
+![Accountability Partner](screenshots/36939.png)
+
+### 8. Installed Apps Management
+![Installed Apps](screenshots/36941.png)
+
 ## Developer
 **Name:** Raushan Kumar  
 **Course:** B.Tech – Computer Science and Engineering  
