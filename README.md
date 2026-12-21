@@ -46,29 +46,28 @@ Screenshots of the application can be added here.
 
 ## Application Screenshots
 
+## Application Screenshots
+
 ### 1. Dashboard
-![Dashboard](screenshots/36931.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### 2. Settings
-![Settings](screenshots/36932.png)
+![Settings](screenshots/Settings.png)
 
-### 3. Focus Timer and Daily Progress
-![Focus Timer](screenshots/36933.png)
+### 3. App Management
+![App Management](screenshots/App%20Management.png)
 
-### 4. Achievements
-![Achievements](screenshots/36934.png)
+### 4. Brain Gate
+![Brain Gate](screenshots/Brain%20Gate.png)
 
-### 5. Brain Gate
-![Brain Gate](screenshots/36935.png)
+### 5. Cooldown Mode
+![Cooldown](screenshots/Cooldown.png)
 
-### 6. Cooldown Mode
-![Cooldown](screenshots/36936.png)
+### 6. Focus Timer
+![Focus Timer](screenshots/Focus%20timer.png)
 
-### 7. Accountability Partner
-![Accountability Partner](screenshots/36939.png)
-
-### 8. Installed Apps Management
-![Installed Apps](screenshots/36941.png)
+### 7. Achievements
+![Achievements](screenshots/Achievements.png)
 
 ## Developer
 **Name:** Raushan Kumar  
